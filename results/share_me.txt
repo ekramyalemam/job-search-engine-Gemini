@@ -1,98 +1,98 @@
-RUN SUMMARY 2026-11-27
+RUN SUMMARY 2026-11-28
 
 SITES
-linkedin: 440 jobs from 26/40 searches (used)
-indeed: 430 jobs from 37/40 searches (used)
-bayt: 165 jobs from 29/40 searches (used)
+linkedin: 350 jobs from 24/40 searches (used)
+indeed: 433 jobs from 37/40 searches (used)
+bayt: 158 jobs from 29/40 searches (used)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 770
-Dropped for missing role keyword: 131
-Dropped for seniority: 32
-Dropped for employment type: 14
-Dropped for exclude words: 70
-Rescued to MAYBE (exclude word but tech title): 4
-Dropped, score 0 (no evidence): 183
+Total after removing duplicates: 722
+Dropped for missing role keyword: 123
+Dropped for seniority: 30
+Dropped for employment type: 10
+Dropped for exclude words: 72
+Rescued to MAYBE (exclude word but tech title): 6
+Dropped, score 0 (no evidence): 153
 Moved to MAYBE list (score 1-3): 249
-Strong matches before merging repeats: 91
-Merged repeated jobs: 8
-Final strong matches: 83
-Final maybe list: 237
-  Priority companies: 9
-  Industry verified: 60
-  Score 5 or more: 73
+Strong matches before merging repeats: 85
+Merged repeated jobs: 11
+Final strong matches: 74
+Final maybe list: 235
+  Priority companies: 10
+  Industry verified: 45
+  Score 5 or more: 57
 
-REGIONS (strong matches): USA 40, Canada 23, Qatar 7, UAE 7, KSA 6
-SCORES: 10:5, 9:3, 8:1, 7:6, 6:34, 5:24, 4:10
+REGIONS (strong matches): USA 38, Canada 19, Qatar 7, KSA 5, UAE 4, Other 1
+SCORES: 10:5, 9:5, 7:6, 6:27, 5:14, 4:17
 
 TOP 15 (score | title | workplace | company | location)
 10 | Incident Manager | Onsite | Bell | Toronto, Ontario, C…
-10 | Head of Service Delivery Qatar Palestin… | Onsite | Ericsson | Doha, Doha, Qatar |…
+10 | Head of Service Delivery Qatar Palestin… | Onsite | Ericsson | Doha, DAW, Qatar | …
 10 | Head of Service Delivery STC-IT Mobily-… | Onsite | Ericsson | Riyadh, Riyadh, Sau…
 10 | Head of Service Delivery KSA | Onsite | Ericsson | Riyadh, Riyadh, Sau…
 10 | Director Customer Operations | Onsite | Ericsson | Toronto, Ontario, C…
 9 | Manager, Network Provisioning | Onsite | Bell | Toronto, Ontario, C…
+9 | Technical Infrastructure Program Manage… | Onsite | Amazon Web Services… | Seattle, WA, USA
 9 | Senior Technical Program Manager, Globa… | Onsite | Google | New York, NY, USA
 9 | Technical Program Manager II, Data Cent… | Onsite | Google | Atlanta, GA, USA
-8 | Senior Manager - Fiber Launch | Onsite | Verizon | Irving, TX, USA
-7 | Customer Delivery Manager (CDM)- QATAR | Onsite | Linnk Group | Doha, Qatar
-7 | Director, IT Infrastructure & Operations | Onsite | Ramudden Global Nor… | Aurora, Ontario, Ca…
-7 | Lead - AI Infrastructure Operations | Onsite | malomatia | Doha, Qatar
-7 | Lead, Infrastructure & IT Operations | Remote | Healthcare Insuranc… | Toronto, Ontario, C…
-7 | Service Delivery Manager - (PA2025Q3JB1… | Hybrid | SS&C Technologies | Toronto, Ontario, C…
-7 | Service Delivery Manager - SAP Managed … | Onsite | EY | Toronto, Ontario, C…
+9 | Delivery Practice Manager, AWS Industri… | Onsite | Amazon Web Services… | Houston, TX, USA
+7 | Enterprise Major Incident Manager | Onsite | Financial Services … | Toronto, ON, Canada
+7 | Enterprise Managed Services Leader | Onsite | BDO Canada | Toronto, Ontario, C…
+7 | Senior Program Manager - AI Infrastruct… | Onsite | Dell Technologies | Dubai, Dubai, Unite…
+7 | Project Manager – Telecommunications & … | Onsite | Avsar Global | Dubai, United Arab …
+7 | IT Manager - Service Delivery | Onsite | Pathway Communicati… | Markham, Ontario, C…
 
 LOWEST 8 STRONG MATCHES
-4 | Senior Security & Incident Manager | Onsite | Merlin Entertainmen… | No match in text
-4 | CTIO - Platform Support Operations Mana… | Onsite | PwC | Verified
-4 | Business Resiliency Associate Incident … | Onsite | JPMorganChase | No match in text
-4 | Incident Manager | Onsite | Wipro | No match in text
-4 | Senior Customer Delivery Manager | Onsite | Computacenter | Unverified
-4 | Service Delivery Director | Onsite | Ladders | Unverified
+4 | Manager, Customer Operations & Order Ma… | Onsite | Spectrum Brands, Inc | Unverified
+4 | Problem & Incident Manager | Onsite | East West Bank | Unverified
+4 | Incident Response Manager - Product & E… | Onsite | Anthropic | Unverified
+4 | Incident Management (IM) Operations Lead | Onsite | IMCS Group | Unverified
+4 | Major Incident Manager | Onsite | Lorven Technologies… | Unverified
 4 | ITSM Incident Manager | Onsite | Cognizant | No match in text
-4 | Sr. Incident Response Manager-Service M… | Hybrid | Target | No match in text
+4 | Major Incident Manager - 101789 | Onsite | Swoon | Unverified
+4 | Incident Manager | Onsite | Insight Global | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
-7 | Project Manager, Field Services | Onsite | Bell | score 3 below 4
+9 | Technology Leader, AWS Global Sales | Onsite | Amazon Web Services… | exclude word 'sales' but title has a tech word
 7 | Director, Delivery CX AI | Onsite | TELUS Digital | score 3 below 4
-7 | Principal Technical Program Manager | Onsite | Microsoft | score 3 below 4
 7 | Sr Technical Project Manager (Unit 42 C… | Onsite | Palo Alto Networks | score 3 below 4
-7 | Head of Digital and Agency | Hybrid | Bell | score 3 below 4
 7 | Sr Engagement Manager | Gestionnaire se… | Onsite | Amazon Web Services… | score 3 below 4
-7 | Senior Customer Success Manager (Transf… | Onsite | Amazon Web Services | score 3 below 4
+7 | Head of Digital and Agency | Hybrid | Bell | score 3 below 4
+6 | Customer Support Manager | Onsite | Motorola Solutions | score 2 below 4
 6 | HSE Manager – Onsite, UAE (Data Center … | Onsite | Decima International | exclude word 'HSE' but title has a tech word
-6 | Client Business Executive - CSS UAE Oma… | Onsite | Ericsson | score 2 below 4
 6 | Global Acct Manager - Etisalat Group | Onsite | Fortinet | score 2 below 4
+6 | Manager II, Retail Wireless Network Ope… | Onsite | EchoStar Corporation | exclude word 'retail' but title has a tech word
+6 | Senior Manager - VEC Project Engagement | Onsite | Verizon | score 3 below 4
 
 DROPPED SAMPLES (to check nothing good is lost)
-- missing role: 131 total; examples:
-    Resident Engineer | Onsite | ENGINEERING CONSORT… | missing role keyword
-    Senior Officer- Support Services and Lo… | Onsite | Roads and Transport… | missing role keyword
-    Specialist - Schedules Planning | Onsite | flydubai | missing role keyword
-    General Technician | Onsite | Accor | missing role keyword
-    Senior Cybersecurity Specialist - Saudi… | Onsite | Egis | missing role keyword
-    OPS Center Development Specialist | Onsite | Qatar Airways | missing role keyword
-- seniority: 32 total; examples:
-    Project Coordinator PT | Remote | TrueNet Communicati… | no seniority word i…
-    Vendor Management PM, Vendor Management… | Onsite | Amazon.com | no seniority word i…
-    Sr Mgr, Commercial Delivery | Remote | ServiceNow | no seniority word i…
-    Account Cloud Engineer | Onsite | Oracle | no seniority word i…
-    Tanfeeth Operations Officer | Onsite | Standard Chartered | no seniority word i…
+- missing role: 123 total; examples:
+    Hot Shot Driver | Onsite | General Air Service… | missing role keyword
+    Social Worker - Emergency | Onsite | William Osler Healt… | missing role keyword
+    Specialist, Customer Success (Higher Ed… | Remote | Pearson | missing role keyword
+    SOC Analyst | Onsite | VAM Systems | missing role keyword
+    Office Coordinator - MENA | Onsite | Flint Culture | missing role keyword
+    Marketing & Business Development Coordi… | Onsite | Carter Murray | missing role keyword
+- seniority: 30 total; examples:
+    ISG Asst Mfg Program Mgr | Onsite | Lenovo | no seniority word i…
     Instore Operations Intern | Onsite | MRSOOL Inc | no seniority word i…
-- exclude word: 70 total; examples:
-    Sales Manager | Onsite | life Pharma | exclude word: sales
-    Director of Technology – Travel & Hospi… | Onsite | Publicis Sapient | exclude word: hospi…
-    Sales & Account Management Director | Onsite | stc | exclude word: sales
+    Delivery Driver | Onsite | Cx3 logistics | no seniority word i…
+    Supervisor - Service Operations | Onsite | Lumos Fiber | no seniority word i…
+    Project Analyst, Real Estate Capital De… | Onsite | Hydro One | no seniority word i…
+    Supervisor - Service Operations | Onsite | Lumos Fiber | no seniority word i…
+- exclude word: 72 total; examples:
+    Security Manager (Construction) | Onsite | PACT - Pearson Acce… | exclude word: const…
     B2B Sales Manager, KSA | Onsite | Flow | exclude word: sales
-    Senior Manager, Hotel Talent Solutions | Remote | IHG Hotels & Resorts | exclude word: hotel
-    Sales Manager, GCC & ME (Arabic Speaker) | Onsite | Mandarin Oriental H… | exclude word: sales
-- score 0: 183 total; examples:
-    Culinary Excellence Manager | Onsite | HelloFresh | score 0: no role or…
-    HARP Medical Director | Hybrid | MetroPlusHealth | score 0: no role or…
-    Manager SMS | Onsite | Qatar Airways | score 0: no role or…
-    Head of Information Technology | Onsite | boundless | score 0: no role or…
-    Head of Production | Onsite | Ghirardelli Chocola… | score 0: no role or…
-    Director - Client Success and Business … | Onsite | Visa | score 0: no role or…
+    QNB3934-Assistant Vice President Large … | Onsite | QNB | exclude word: assis…
+    Store Manager - Kay Jewelers - Hamilton… | Onsite | Signet Jewelers | exclude word: store
+    Business Development Manager -IT Sales | Onsite | Brainvire Infotech … | exclude word: sales
+    Director, Revenue Management, Managed H… | Remote | Choice Hotels | exclude word: hotel
+- score 0: 153 total; examples:
+    Business Development Manager - Saudi Ar… | Onsite | Hunter Amenities In… | score 0: no role or…
+    Director, Business Value Consulting | Remote | Dentsu Inc | score 0: no role or…
+    AFCAP V Qatar - NTV Leasing Services: V… | Onsite | KBR, Inc. | score 0: no role or…
+    Associate Director Event Services | Onsite | Spurs Sports & Ente… | score 0: no role or…
+    Customer Experience Manager | Onsite | Delivery Hero SE | score 0: no role or…
+    Head of Strategy and Chief of Staff (Of… | Onsite | Philips | score 0: no role or…
