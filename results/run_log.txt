@@ -1,19 +1,20 @@
-OK     linkedin | senior service delivery manager | Dubai, UAE -> 20 jobs
+EMPTY  linkedin | senior service delivery manager | Dubai, UAE
 OK     indeed | senior service delivery manager | Dubai, UAE -> 20 jobs
 EMPTY  bayt | senior service delivery manager | Dubai, UAE
 EMPTY  google | senior service delivery manager | Dubai, UAE
 EMPTY  glassdoor | senior service delivery manager | Dubai, UAE
 EMPTY  linkedin | managed services director | Dubai, UAE
-OK     indeed | managed services director | Dubai, UAE -> 4 jobs
+OK     indeed | managed services director | Dubai, UAE -> 5 jobs
 EMPTY  bayt | managed services director | Dubai, UAE
 EMPTY  google | managed services director | Dubai, UAE
 EMPTY  glassdoor | managed services director | Dubai, UAE
-OK     linkedin | head of service delivery | Dubai, UAE -> 20 jobs
+EMPTY  linkedin | head of service delivery | Dubai, UAE
 OK     indeed | head of service delivery | Dubai, UAE -> 20 jobs
 EMPTY  bayt | head of service delivery | Dubai, UAE
 EMPTY  google | head of service delivery | Dubai, UAE
 EMPTY  glassdoor | head of service delivery | Dubai, UAE
 EMPTY  linkedin | customer operations manager telecom | Dubai, UAE
+SKIPPED linkedin: no jobs after 4 tries
 OK     indeed | customer operations manager telecom | Dubai, UAE -> 1 jobs
 EMPTY  bayt | customer operations manager telecom | Dubai, UAE
 SKIPPED bayt: no jobs after 4 tries
@@ -21,105 +22,69 @@ EMPTY  google | customer operations manager telecom | Dubai, UAE
 SKIPPED google: no jobs after 4 tries
 EMPTY  glassdoor | customer operations manager telecom | Dubai, UAE
 SKIPPED glassdoor: no jobs after 4 tries
-EMPTY  linkedin | network operations manager | Dubai, UAE
 OK     indeed | network operations manager | Dubai, UAE -> 20 jobs
-OK     linkedin | major incident manager | Dubai, UAE -> 20 jobs
-OK     indeed | major incident manager | Dubai, UAE -> 4 jobs
-OK     linkedin | cloud service delivery manager | Dubai, UAE -> 20 jobs
-OK     indeed | cloud service delivery manager | Dubai, UAE -> 18 jobs
-OK     linkedin | telecom program manager | Dubai, UAE -> 10 jobs
+OK     indeed | major incident manager | Dubai, UAE -> 5 jobs
+OK     indeed | cloud service delivery manager | Dubai, UAE -> 11 jobs
 OK     indeed | telecom program manager | Dubai, UAE -> 3 jobs
-OK     linkedin | senior service delivery manager | Doha, Qatar -> 10 jobs
-OK     indeed | senior service delivery manager | Doha, Qatar -> 15 jobs
-OK     linkedin | managed services director | Doha, Qatar -> 20 jobs
-OK     indeed | managed services director | Doha, Qatar -> 3 jobs
-OK     linkedin | head of service delivery | Doha, Qatar -> 10 jobs
-OK     indeed | head of service delivery | Doha, Qatar -> 10 jobs
-OK     linkedin | customer operations manager telecom | Doha, Qatar -> 10 jobs
-OK     indeed | customer operations manager telecom | Doha, Qatar -> 2 jobs
-EMPTY  linkedin | network operations manager | Doha, Qatar
-OK     indeed | network operations manager | Doha, Qatar -> 19 jobs
-EMPTY  linkedin | major incident manager | Doha, Qatar
+OK     indeed | senior service delivery manager | Doha, Qatar -> 13 jobs
+OK     indeed | managed services director | Doha, Qatar -> 2 jobs
+OK     indeed | head of service delivery | Doha, Qatar -> 8 jobs
+OK     indeed | customer operations manager telecom | Doha, Qatar -> 1 jobs
+OK     indeed | network operations manager | Doha, Qatar -> 15 jobs
 OK     indeed | major incident manager | Doha, Qatar -> 1 jobs
-EMPTY  linkedin | cloud service delivery manager | Doha, Qatar
-OK     indeed | cloud service delivery manager | Doha, Qatar -> 2 jobs
-OK     linkedin | telecom program manager | Doha, Qatar -> 20 jobs
+OK     indeed | cloud service delivery manager | Doha, Qatar -> 6 jobs
 OK     indeed | telecom program manager | Doha, Qatar -> 1 jobs
-OK     linkedin | senior service delivery manager | Riyadh, Saudi Arabia -> 20 jobs
 OK     indeed | senior service delivery manager | Riyadh, Saudi Arabia -> 20 jobs
-OK     linkedin | managed services director | Riyadh, Saudi Arabia -> 20 jobs
-EMPTY  indeed | managed services director | Riyadh, Saudi Arabia
-OK     linkedin | head of service delivery | Riyadh, Saudi Arabia -> 20 jobs
+OK     indeed | managed services director | Riyadh, Saudi Arabia -> 1 jobs
 OK     indeed | head of service delivery | Riyadh, Saudi Arabia -> 7 jobs
-OK     linkedin | customer operations manager telecom | Riyadh, Saudi Arabia -> 20 jobs
-OK     indeed | customer operations manager telecom | Riyadh, Saudi Arabia -> 1 jobs
-EMPTY  linkedin | network operations manager | Riyadh, Saudi Arabia
+EMPTY  indeed | customer operations manager telecom | Riyadh, Saudi Arabia
 OK     indeed | network operations manager | Riyadh, Saudi Arabia -> 20 jobs
-EMPTY  linkedin | major incident manager | Riyadh, Saudi Arabia
-OK     indeed | major incident manager | Riyadh, Saudi Arabia -> 3 jobs
-OK     linkedin | cloud service delivery manager | Riyadh, Saudi Arabia -> 10 jobs
+OK     indeed | major incident manager | Riyadh, Saudi Arabia -> 1 jobs
 OK     indeed | cloud service delivery manager | Riyadh, Saudi Arabia -> 8 jobs
-EMPTY  linkedin | telecom program manager | Riyadh, Saudi Arabia
 EMPTY  indeed | telecom program manager | Riyadh, Saudi Arabia
-EMPTY  linkedin | senior service delivery manager | Toronto, Canada
 OK     indeed | senior service delivery manager | Toronto, Canada -> 20 jobs
 EMPTY  zip_recruiter | senior service delivery manager | Toronto, Canada
-EMPTY  linkedin | managed services director | Toronto, Canada
 OK     indeed | managed services director | Toronto, Canada -> 20 jobs
 EMPTY  zip_recruiter | managed services director | Toronto, Canada
-OK     linkedin | head of service delivery | Toronto, Canada -> 20 jobs
 OK     indeed | head of service delivery | Toronto, Canada -> 20 jobs
 EMPTY  zip_recruiter | head of service delivery | Toronto, Canada
-OK     linkedin | customer operations manager telecom | Toronto, Canada -> 10 jobs
-OK     indeed | customer operations manager telecom | Toronto, Canada -> 8 jobs
+OK     indeed | customer operations manager telecom | Toronto, Canada -> 7 jobs
 EMPTY  zip_recruiter | customer operations manager telecom | Toronto, Canada
 SKIPPED zip_recruiter: no jobs after 4 tries
-OK     linkedin | network operations manager | Toronto, Canada -> 20 jobs
 OK     indeed | network operations manager | Toronto, Canada -> 20 jobs
-OK     linkedin | major incident manager | Toronto, Canada -> 20 jobs
 OK     indeed | major incident manager | Toronto, Canada -> 20 jobs
-OK     linkedin | cloud service delivery manager | Toronto, Canada -> 10 jobs
 OK     indeed | cloud service delivery manager | Toronto, Canada -> 20 jobs
-EMPTY  linkedin | telecom program manager | Toronto, Canada
 OK     indeed | telecom program manager | Toronto, Canada -> 11 jobs
-OK     linkedin | senior service delivery manager | United States -> 20 jobs
 OK     indeed | senior service delivery manager | United States -> 20 jobs
-OK     linkedin | managed services director | United States -> 20 jobs
 OK     indeed | managed services director | United States -> 20 jobs
-OK     linkedin | head of service delivery | United States -> 20 jobs
 OK     indeed | head of service delivery | United States -> 20 jobs
-OK     linkedin | customer operations manager telecom | United States -> 10 jobs
 OK     indeed | customer operations manager telecom | United States -> 11 jobs
-OK     linkedin | network operations manager | United States -> 20 jobs
 EMPTY  indeed | network operations manager | United States
-EMPTY  linkedin | major incident manager | United States
 OK     indeed | major incident manager | United States -> 20 jobs
-EMPTY  linkedin | cloud service delivery manager | United States
 OK     indeed | cloud service delivery manager | United States -> 20 jobs
-OK     linkedin | telecom program manager | United States -> 10 jobs
 OK     indeed | telecom program manager | United States -> 18 jobs
 
 === SITE SUMMARY ===
-linkedin: 430 jobs from 26/40 searches (used)
-indeed: 470 jobs from 37/40 searches (used)
+linkedin: 0 jobs from 0/4 searches (skipped)
+indeed: 456 jobs from 37/40 searches (used)
 bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 === FILTERS ===
-Total after removing duplicates: 734
-Dropped for missing role keyword: 86
-Dropped for seniority: 29
-Dropped for employment type: 13
-Dropped for exclude words: 67
-Rescued to MAYBE (exclude word but tech title): 11
-Dropped, score 0 (no evidence): 169
-Moved to MAYBE list (score 1-3): 255
-Strong matches before merging repeats: 115
-Merged repeated jobs: 9
-Final strong matches: 106
-Final maybe list: 244
-  Priority companies: 9
-  Industry verified: 68
-  Score 5 or more: 83
+Total after removing duplicates: 406
+Dropped for missing role keyword: 71
+Dropped for seniority: 16
+Dropped for employment type: 12
+Dropped for exclude words: 45
+Rescued to MAYBE (exclude word but tech title): 9
+Dropped, score 0 (no evidence): 86
+Moved to MAYBE list (score 1-3): 127
+Strong matches before merging repeats: 49
+Merged repeated jobs: 2
+Final strong matches: 47
+Final maybe list: 125
+  Priority companies: 7
+  Industry verified: 40
+  Score 5 or more: 43
