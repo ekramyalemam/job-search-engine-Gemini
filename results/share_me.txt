@@ -1,98 +1,98 @@
-RUN SUMMARY 2026-12-18
+RUN SUMMARY 2026-12-19
 
 SITES
-linkedin: 563 jobs from 31/40 searches (used)
-indeed: 418 jobs from 36/40 searches (used)
-bayt: 40 jobs from 9/40 searches (used)
+linkedin: 669 jobs from 36/40 searches (used)
+indeed: 435 jobs from 37/40 searches (used)
+bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 788
-Dropped for missing role keyword: 97
-Dropped for seniority: 32
-Dropped for employment type: 11
-Dropped for exclude words: 90
-Rescued to MAYBE (exclude word but tech title): 9
-Dropped, score 0 (no evidence): 148
-Moved to MAYBE list (score 1-3): 285
-Strong matches before merging repeats: 125
-Merged repeated jobs: 8
-Final strong matches: 117
-Final maybe list: 270
-  Priority companies: 10
-  Industry verified: 91
-  Score 5 or more: 99
+Total after removing duplicates: 829
+Dropped for missing role keyword: 91
+Dropped for seniority: 30
+Dropped for employment type: 17
+Dropped for exclude words: 100
+Rescued to MAYBE (exclude word but tech title): 10
+Dropped, score 0 (no evidence): 158
+Moved to MAYBE list (score 1-3): 290
+Strong matches before merging repeats: 143
+Merged repeated jobs: 5
+Final strong matches: 138
+Final maybe list: 278
+  Priority companies: 9
+  Industry verified: 113
+  Score 5 or more: 123
 
-REGIONS (strong matches): USA 71, Canada 27, KSA 9, UAE 5, Qatar 3, Other 2
-SCORES: 10:2, 9:7, 8:1, 7:9, 6:60, 5:20, 4:18
+REGIONS (strong matches): USA 80, Canada 35, KSA 12, UAE 6, Qatar 4, Other 1
+SCORES: 10:1, 9:7, 8:1, 7:13, 6:69, 5:32, 4:15
 
 TOP 15 (score | title | workplace | company | location)
-10 | Director Customer Operations | Onsite | Ericsson | Toronto, Ontario, C…
 10 | Cloud Operations Team Lead - AWS | Onsite | Kyndryl | Toronto, Ontario, C…
 9 | Infrastructure Technical Program Manage… | Onsite | Amazon Web Services… | Seattle, WA, USA | …
+9 | Technical Program Manager III, Data Cen… | Onsite | Google | New York, NY, USA
 9 | Data Center Operations Manager, Hardwar… | Onsite | Google | Council Bluffs, IA,…
 9 | 5G Wireless Delivery Project Manager | Hybrid | Verizon | Salt Lake City, UT,…
 9 | Data Center Program Manager | Onsite | Microsoft | San Antonio, TX, USA
 9 | Technical Program Manager II, Data Cent… | Hybrid | Google | Reston, VA, USA
 9 | Technical Program Manager I, Data Cente… | Onsite | Google | Atlanta, GA, USA
-9 | Data Center Build Program Manager | Onsite | Microsoft | Quincy, WA, USA
 8 | Senior Technical Specialist, Wireless P… | Remote | Rogers Communicatio… | Brampton, ON, Canada
+7 | Business Development Manager — Managed … | Onsite | Digital Workspaces … | Dubai, DU, United A…
+7 | Enterprise Major Incident Manager | Onsite | Financial Services … | Toronto, Ontario, C…
 7 | Service Delivery Manager | Onsite | NTT DATA, Inc. | Riyadh, Riyadh, Sau…
 7 | Service Delivery Manager | Onsite | NTT DATA | الرياض, S01, Saudi …
 7 | Senior Manager – Utilities – Transmissi… | Onsite | Accenture | Toronto, Ontario, C…
 7 | Service Assurance Manager | Onsite | Vodafone | Doha, Doha, Qatar
-7 | Senior Manager, Network Operations | Onsite | Metrolinx | Greater Toronto Are…
 
 LOWEST 8 STRONG MATCHES
+4 | Manager, Incident Management | Onsite | Capital Group | No match in text
+4 | Service Delivery Manager | Onsite | cander | No match in text
+4 | Service Delivery Executive | Onsite | Milestone Technolog… | Unverified
 4 | Customer Operations Manager | Onsite | Spectrum Brands, Inc | No match in text
-4 | Manager, Service Operations | Onsite | ERGO NEXT Insurance | Unverified
-4 | Senior Manager Service Delivery Managem… | Onsite | Ladders | Unverified
+4 | Manager, Service Operations | Hybrid | ERGO NEXT Insurance | No match in text
+4 | Incident Manager | Onsite | Koniag Government S… | Unverified
 4 | Senior Manager Service Delivery | Remote | Gainwell Technologi… | No match in text
 4 | Manager of Networks Operations | Onsite | Oncor Electric Deli… | Unverified
-4 | Site Service Delivery Operations Lead -… | Onsite | Dunhill Professiona… | Unverified
-4 | Incident Operations Manager | Onsite | Chime | No match in text
-4 | Oracle Service Delivery Manager | Onsite | Centroid Systems | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
 9 | Logistics Operations Manager, Google Cl… | Onsite | Google | exclude word 'logistics' but title has a tech word
 7 | Director, Delivery CX AI | Onsite | TELUS Digital | score 3 below 4
+6 | Gestionnaire principal, stratégie et né… | Onsite | Bell | score 2 below 4
+6 | Senior Manager, Strategic & Negotiations | Hybrid | Bell | score 2 below 4
+6 | Senior Manager Service Delivery Managem… | Onsite | BioSpace | exclude word 'finance' but title has a tech word
 6 | Leader, Renewals | Onsite | Cisco | score 2 below 4
 6 | Client Relationship Leader (Retirement … | Onsite | TELUS Health | score 2 below 4
 6 | Sr. Manager Value Prop | Onsite | Rogers Communicatio… | score 2 below 4
 6 | Major Incident Manager, Assistant Vice … | Onsite | State Street | exclude word 'assistant' but title has a tech word
-6 | Senior Program Manager (Government) | Onsite | AT&T | score 3 below 4
-6 | PIPE Program Manager | Onsite | Ciena | score 3 below 4
-6 | Gestionnaire principal, stratégie et né… | Onsite | Bell | score 2 below 4
-6 | Manager II, Retail Wireless Network Ope… | Onsite | EchoStar Corporation | exclude word 'retail' but title has a tech word
+6 | Quality Manager - Infrastructure & High… | Onsite | Alpha Leadership Co. | exclude word 'highways' but title has a tech word
 
 DROPPED SAMPLES (to check nothing good is lost)
-- missing role: 97 total; examples:
-    Labour Relations Consultant | Onsite | Hydro One | missing role keyword
-    TPY 2 Sustainment PM | Onsite | Raytheon | missing role keyword
-    HOSTESS | Onsite | Hot n cool | missing role keyword
-    Sr. Specialist, Customer Systems Develo… | Onsite | alfanar | missing role keyword
-    Warehouse/Stock Associate | Onsite | Mondelēz Internatio… | missing role keyword
-    Ground Experience Specialist (Qatari Na… | Onsite | Qatar Airways | missing role keyword
-- seniority: 32 total; examples:
-    Sr. Site Project Supervisor | Onsite | Tacc Construction | no seniority word i…
-    Network Administrator | Onsite | CGI | no seniority word i…
-    Supervisor - Service Operations | Onsite | Lumos Fiber | no seniority word i…
+- missing role: 91 total; examples:
+    Client Services Specialist | Remote | Smooth Commerce | missing role keyword
+    Senior Expert - GRC | Onsite | malomatia | missing role keyword
+    Data Specialist | Remote | Payments Canada | missing role keyword
+    Customer Success Associate | Remote | SWTCH Energy Inc. | missing role keyword
+    Multifunction Services Supervisor Senior | Remote | The University of M… | missing role keyword
+    HR Consultant | Onsite | iGaming Ontario | missing role keyword
+- seniority: 30 total; examples:
+    Principal Cloud Operations Engineer (GC… | Onsite | Halian | Managed Se… | no seniority word i…
     ISG Asst Mfg Program Mgr | Onsite | Lenovo | no seniority word i…
-    Sr. Security Operations Specialist (OT) | Onsite | MSI Qatar | no seniority word i…
+    IT Specialist - Cloud | Onsite | Eaton | no seniority word i…
+    Vendor and Plant Operations Supervisor … | Onsite | Hunter Communicatio… | no seniority word i…
+    Forward Deployed Engineering specialize… | Onsite | Globant | no seniority word i…
     Facility Programs Officer | Onsite | Hydro One | no seniority word i…
-- exclude word: 90 total; examples:
-    Test Delivery Manager - Retail & POS | Hybrid | Capgemini | exclude word: retail
-    Account Executive- Enterprise Construct… | Onsite | Rogers Communicatio… | exclude word: sales
-    Marketing Manager for Luxury Wedding & … | Remote | Premium Wedding & E… | exclude word: marke…
-    Head of LHH Recruitment Solutions | Onsite | The Adecco Group | exclude word: recru…
-    Store Director - Flex | Onsite | Maverik | exclude word: store
-    Director, Channel Sales | Remote | Nerdio | exclude word: sales
-- score 0: 148 total; examples:
-    Senior Manager MCC | Onsite | Riyadh Air | طيران … | score 0: no role or…
-    Senior Modern Workplace Manager | Remote | TALENTMATE | score 0: no role or…
-    Country Managing Director | Hybrid | GuestReady | score 0: no role or…
-    Information Technology Manager | Onsite | SEE Holding | score 0: no role or…
-    Senior Manager Cargo Systems | Onsite | Riyadh Air | طيران … | score 0: no role or…
-    Head of Camp Administration | Onsite | Manforce Trading an… | score 0: no role or…
+- exclude word: 100 total; examples:
+    Account Executive, Freight Sales (Entry… | Onsite | Falco | exclude word: sales
+    IT Sales Manager | Onsite | MILESTONE HOMES REA… | exclude word: sales
+    Customer Service Manager | Onsite | Confidential | exclude word: custo…
+    Head of Sales | Remote | Healthy Gamer LLC | exclude word: sales
+    Branch Sales Manager | Onsite | awazel | exclude word: sales
+    QNB3591 - Assistant Vice President Corp… | Onsite | QNB Group | exclude word: assis…
+- score 0: 158 total; examples:
+    MANAGER RESIDENT SERVICES | Onsite | City of Toronto | score 0: no role or…
+    Head Butler | Onsite | Raffles Hotels & Re… | score 0: no role or…
+    QHRO Programme Manager | Onsite | BSL | score 0: no role or…
+    Manager, Strategic Communications | Onsite | Kensington Health | score 0: no role or…
+    Director of Credit | Onsite | Sonepar | score 0: no role or…
+    VP, Client Services (Hybrid) | Onsite | Broadridge | score 0: no role or…
